@@ -1,0 +1,5 @@
+add_test([=[RectangleTest.AreaAndCentroid]=]  /Users/povidlo/Documents/ooplabs/lab3/build/tests [==[--gtest_filter=RectangleTest.AreaAndCentroid]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[RectangleTest.AreaAndCentroid]=]  PROPERTIES WORKING_DIRECTORY /Users/povidlo/Documents/ooplabs/lab3/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[FigureArrayTest.AddRemoveTotalArea]=]  /Users/povidlo/Documents/ooplabs/lab3/build/tests [==[--gtest_filter=FigureArrayTest.AddRemoveTotalArea]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[FigureArrayTest.AddRemoveTotalArea]=]  PROPERTIES WORKING_DIRECTORY /Users/povidlo/Documents/ooplabs/lab3/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  tests_TESTS RectangleTest.AreaAndCentroid FigureArrayTest.AddRemoveTotalArea)
